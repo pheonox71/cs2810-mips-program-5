@@ -100,8 +100,8 @@ decode_instruction:
 
  # Isolate opcode (bits 31-26) 1111 1100 0000 0000 0000 0000 0000 0000
 	
-	sll $s1, $s0, 27
-	srl $s1, $s1, 27
+	#sll $s1, $s0, 27
+	srl $s1, $s0, 26
  # Task 3 (later): Set/Values call process_instruction_procedure
  # Set return value
 	move $v0, $s1
